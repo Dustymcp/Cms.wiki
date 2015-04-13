@@ -2,7 +2,7 @@
 This is a cms made on asp.net Webforms with Entity Framework as a backend supporting multiple database structures.
 As a frontend it is integrated with twitter bootstrap to make editing it easy.
 
-It is still a work in progress, hit me up on jakob@danmarkvip.dk if you want to collaborate on this.
+*Remember this is work in progress, bugs and errors will occur, feel free to report bugs.
 
 # Installation
 * Download and unzip into IIS webserver folder.
