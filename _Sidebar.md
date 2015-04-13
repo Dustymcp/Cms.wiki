@@ -1,1 +1,1 @@
-[Download](https://github.com/Dustymcp/Cms/archive/master.zip)
+[Latest Version](https://github.com/Dustymcp/Cms/archive/master.zip)
